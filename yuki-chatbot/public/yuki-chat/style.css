@@ -35,3 +35,11 @@ body {
   color: white;
   font-weight: bold;
 }
+.dbd-badge {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+.dbd-badge img {
+  max-width: 150px;
+  height: auto;
+}
