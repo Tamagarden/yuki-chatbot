@@ -35,3 +35,21 @@ body {
   color: white;
   font-weight: bold;
 }
+.dbd-footer {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+.dbd-badge {
+  display: inline-block;
+  transition: opacity 0.2s ease;
+}
+.dbd-badge:hover {
+  opacity: 0.85;
+}
+.dbd-badge img {
+  max-width: 150px;
+  height: auto;
+  vertical-align: middle;
+}
